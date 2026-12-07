@@ -1,11 +1,7 @@
 import './App.css';
 import 'bootstrap/dist/css/bootstrap.min.css';
+import { PizzaSize } from './PizzaSize';
 
-const PizzaSize = () => (
-  <h2>
-    Choose your pizza size...
-  </h2>
-);
 
 const App = () => {
 
