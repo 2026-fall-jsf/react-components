@@ -1,0 +1,21 @@
+.KdemottComponent form {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.75rem;
+}
+
+.KdemottComponent p {
+	margin: 0.75rem;
+}
+
+.pokemonInfoOutput {
+    display: flex;
+    align-items: center;
+    /* flex-direction: row-reverse; */
+    padding-top: 10px;
+}
+
+img {
+    width: 200px;
+    height: 200x;
+}
