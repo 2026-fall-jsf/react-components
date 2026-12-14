@@ -1,7 +1,7 @@
 import './App.css';
 import 'bootstrap/dist/css/bootstrap.min.css';
 import { PizzaToppings } from './PizzaToppings';
-import KdemottComponent from './KdemottComponent';
+import { KdemottComponent } from './KdemottComponent';
 
 const App = () => {
 
