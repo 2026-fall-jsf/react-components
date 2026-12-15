@@ -82,15 +82,6 @@ export const PizzaToppings = () => {
       x => x.checked
     );
 
-    const newCheckedPrices = newChecked.map(
-      x => x.price
-    );
-
-    const newTotal = newCheckedPrices.reduce(
-      (acc, p) => acc + p, 
-      0,
-    );
-
     // // EXERCISE #1 - delete the state above and this line
     // setSelectedCount(newChecked.length);
 
@@ -102,13 +93,9 @@ export const PizzaToppings = () => {
     // EXERCISE #5 - delete the state above and this line
     setUnselectedNames(newPizzaToppingsState.filter(x => !x.checked).map(x => x.name).join(", "));
 
-  
-
     // EXERCISE #9 - delete the state above and this line
-    setTax(newTotal * 0.0825);
 
     // EXERCISE #10 - delete the state above and this line
-    setTotalWithTax(newTotal * 1.0825);
 
   };
 
