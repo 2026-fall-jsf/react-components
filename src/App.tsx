@@ -1,6 +1,7 @@
 import './App.css';
 import 'bootstrap/dist/css/bootstrap.min.css';
 import { PizzaToppings } from './PizzaToppings';
+import { SkComponent } from './skComponent';
 import { JebashelComponent } from './JebashelComponent';
 import { MlyComponent } from './MlyComponent';
 import { ELeeComponent } from './ELeeComponent';
@@ -17,6 +18,7 @@ const App = () => {
         Our React components...
       </h1>
       <PizzaToppings />
+      <SkComponent />
       <TsteeleComponent />
       <EgaritaluisComponent />
       <ELeeComponent />
